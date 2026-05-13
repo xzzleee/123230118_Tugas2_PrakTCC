@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Notes Fullstack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Catatanku</h2>
+        
+        <input type="hidden" id="noteId">
+        <input type="text" id="judul" placeholder="Judul Catatan" required>
+        <textarea id="isi" placeholder="Isi catatan..." rows="4" required></textarea>
+        <button onclick="saveNote()" class="btn-save">Simpan Catatan</button>
+
+        <div id="notesList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

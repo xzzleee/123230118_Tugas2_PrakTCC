@@ -1,0 +1,91 @@
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    margin: 20px; 
+    background-color: #f4f4f9; 
+}
+
+.container { 
+    max-width: 600px; 
+    margin: auto; 
+    background: white; 
+    padding: 20px; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+}
+
+h2 {
+    color: #333;
+    text-align: center;
+}
+
+input, textarea { 
+    width: 100%; 
+    margin-bottom: 12px; 
+    padding: 10px; 
+    box-sizing: border-box; 
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.btn-save { 
+    width: 100%;
+    background: #4CAF50; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+    padding: 10px; 
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.btn-save:hover {
+    background: #45a049;
+}
+
+.note-card { 
+    border: 1px solid #eaeaea; 
+    padding: 15px; 
+    margin-top: 15px; 
+    border-radius: 6px; 
+    background-color: #fafafa;
+}
+
+.note-card h3 {
+    margin-top: 0;
+    color: #222;
+}
+
+.note-card p {
+    color: #555;
+    white-space: pre-wrap;
+}
+
+.note-card small {
+    color: #888;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.btn-edit { 
+    background: #ffa500; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+    padding: 6px 12px; 
+    border-radius: 4px;
+    margin-right: 5px;
+}
+
+.btn-delete { 
+    background: #ff4d4d; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+    padding: 6px 12px; 
+    border-radius: 4px;
+}
+
+.btn-edit:hover { background: #e69500; }
+.btn-delete:hover { background: #e60000; }
